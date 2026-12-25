@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468" role="img" aria-labelledby="t d">
+  <title id="t">Gabriel Santana, desenvolvedor backend Python</title>
+  <desc id="d">Saída das demos: na primeira rodada cada robô faz o trabalho; na segunda, faz zero, porque nada é duplicado.</desc>
+  <style>
+    .s { font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; font-size: 21px; }
+    .z { font-weight: 700; }
+    .l { animation: entra .45s ease-out both; }
+    @keyframes entra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .l { animation: none; } }
+  </style>
+  <rect x=".5" y=".5" width="959" height="467" rx="14" fill="#141b26" stroke="#2a3444"/>
+  <text x="46" y="92" class="s" font-size="54" font-weight="700" letter-spacing="-1" fill="#eef1f5">Gabriel Santana</text>
+  <text x="48" y="132" class="s" font-size="24" fill="#9aa7b8">Backend Python, automações e integrações</text>
+  <text x="48" y="196" class="s" font-size="26" font-weight="600" fill="#eef1f5">Rodar de novo não pode duplicar nada.</text>
+  <line x1="48" y1="268" x2="912" y2="268" stroke="#2a3444"/>
+  <text x="48" y="254" class="s" font-size="19" fill="#9aa7b8">Saída das demos</text>
+  <text x="690" y="254" class="s" font-size="19" text-anchor="end" fill="#9aa7b8">1ª rodada</text>
+  <text x="912" y="254" class="s" font-size="19" text-anchor="end" fill="#9aa7b8">2ª rodada</text>
+  <g class="l" style="animation-delay:0.30s">
+    <text x="48" y="304" class="m" fill="#eef1f5">gestor-identidades-ad</text>
+    <text x="690" y="304" class="m" text-anchor="end" fill="#eef1f5">79 contas ajustadas</text>
+    <text x="912" y="304" class="m z" text-anchor="end" fill="#f2b544">0</text>
+  </g>
+  <g class="l" style="animation-delay:0.65s">
+    <text x="48" y="344" class="m" fill="#eef1f5">coletor-relatorios-rpa</text>
+    <text x="690" y="344" class="m" text-anchor="end" fill="#eef1f5">16 relatórios</text>
+    <text x="912" y="344" class="m z" text-anchor="end" fill="#f2b544">0</text>
+  </g>
+  <g class="l" style="animation-delay:1.00s">
+    <text x="48" y="384" class="m" fill="#eef1f5">orquestrador-transferencias</text>
+    <text x="690" y="384" class="m" text-anchor="end" fill="#eef1f5">48 transferências</text>
+    <text x="912" y="384" class="m z" text-anchor="end" fill="#f2b544">0</text>
+  </g>
+  <g class="l" style="animation-delay:1.35s">
+    <text x="48" y="424" class="m" fill="#eef1f5">entrega-gravacoes-auditoria</text>
+    <text x="690" y="424" class="m" text-anchor="end" fill="#eef1f5">120 gravações</text>
+    <text x="912" y="424" class="m z" text-anchor="end" fill="#f2b544">0</text>
+  </g>
+</svg>
