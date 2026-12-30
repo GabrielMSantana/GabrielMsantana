@@ -11,10 +11,13 @@ São versões abertas de sistemas que desenvolvi no trabalho, com nomes e dados 
 
 | Projeto | O que faz | O original, em produção |
 |---|---|---|
+| [**portal-operacoes**](https://github.com/GabrielMSantana/portal-operacoes) | Portal interno em FastAPI e React: chamados, agenda, arquivos da rede e painel de e-mails | 142 endpoints e 33 telas |
 | [**motor-disparo-email**](https://github.com/GabrielMSantana/motor-disparo-email) | Dispara e-mails em massa com asyncio e reserva a fila no SQL Server para nunca repetir um envio | mais de 500 mil e-mails por dia |
 | [**gestor-identidades-ad**](https://github.com/GabrielMSantana/gestor-identidades-ad) | Cria, move e desativa contas do Active Directory a partir dos dados do RH | cerca de 1.300 contas |
 
-Em publicação: `portal-operacoes`, `orquestrador-transferencias`, `coletor-relatorios-rpa`, `entrega-gravacoes-auditoria`.
+Em publicação: `orquestrador-transferencias`, `coletor-relatorios-rpa`, `entrega-gravacoes-auditoria`.
+
+<a href="https://github.com/GabrielMSantana/portal-operacoes"><img src="https://raw.githubusercontent.com/GabrielMSantana/portal-operacoes/main/docs/tela-chamados.png" alt="Tela de chamados do portal-operacoes" width="100%"></a>
 
 ## Tecnologias
 
